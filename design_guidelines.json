@@ -1,0 +1,115 @@
+{
+  "theme": "LIGHT",
+  "archetype": "Swiss & High-Contrast",
+  "mood": "Precise, Authoritative, Function-first, Minimalist",
+  "typography": {
+    "headings": {
+      "fontFamily": "Cabinet Grotesk, sans-serif",
+      "weights": ["400", "700", "900"],
+      "styling": "tracking-tight leading-none"
+    },
+    "body": {
+      "fontFamily": "IBM Plex Sans, sans-serif",
+      "weights": ["400", "500", "600"],
+      "styling": "leading-relaxed"
+    },
+    "mono": {
+      "fontFamily": "IBM Plex Mono, monospace",
+      "weights": ["400", "600"],
+      "styling": "tracking-tight"
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "h3": "text-xl sm:text-2xl font-bold tracking-tight",
+      "h4": "text-lg sm:text-xl font-semibold",
+      "body": "text-base text-slate-700",
+      "small": "text-sm text-slate-500",
+      "overline": "text-xs font-bold uppercase tracking-[0.2em] text-slate-500"
+    }
+  },
+  "colors": {
+    "background": "#F8F9FA",
+    "surface": "#FFFFFF",
+    "surfaceHover": "#F1F5F9",
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#64748B",
+      "inverse": "#FFFFFF"
+    },
+    "primary": {
+      "DEFAULT": "#0033FF",
+      "hover": "#0024B3",
+      "foreground": "#FFFFFF"
+    },
+    "tags": {
+      "epic": { "bg": "#E0E7FF", "text": "#3730A3", "border": "#C7D2FE" },
+      "frontend": { "bg": "#FEF3C7", "text": "#92400E", "border": "#FDE68A" },
+      "backend": { "bg": "#FCE7F3", "text": "#9D174D", "border": "#FBCFE8" },
+      "database": { "bg": "#DCFCE7", "text": "#166534", "border": "#BBF7D0" },
+      "ai": { "bg": "#F3E8FF", "text": "#6B21A8", "border": "#E9D5FF" },
+      "status_todo": { "bg": "#F1F5F9", "text": "#475569", "border": "#CBD5E1" },
+      "status_progress": { "bg": "#DBEAFE", "text": "#1E3A8A", "border": "#BFDBFE" },
+      "status_done": { "bg": "#D1FAE5", "text": "#065F46", "border": "#A7F3D0" }
+    },
+    "borders": "#E2E8F0"
+  },
+  "layout": {
+    "spacing": "Generous container padding (p-6, p-8) but tight internal widget spacing (gap-4) for data density.",
+    "grid": {
+      "dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "form": "grid-cols-1 gap-6",
+      "backlog": "grid-cols-1 gap-3"
+    },
+    "surfaces": "Grid Borders (The 'Technical' Look). Expose the skeleton. Minimal border-radius (rounded-none or rounded-sm). 1px solid borders (border-slate-200). No soft shadows, flat UI. Use sharp 4px or 8px offset shadows for floating elements if needed."
+  },
+  "components": {
+    "buttons": "Square or rounded-sm corners. High contrast. Primary uses #0033FF. Hover state must explicitly darken background and maintain white text.",
+    "cards": "Flat background (bg-white), 1px solid border (border-slate-200). No shadow by default. Hover: shadow-sm and border-slate-300.",
+    "inputs": "Shadcn defaults but remove border-radius (rounded-none or rounded-sm). Focus state: ring-2 ring-[#0033FF].",
+    "badges": "Square borders, vibrant tag colors (see color config).",
+    "modals_dialogs": "Solid white background, 1px border. Backdrop blur heavy (backdrop-blur-sm bg-slate-900/40)."
+  },
+  "animations": {
+    "hover": "transition-colors duration-200 ease-in-out",
+    "lists": "Staggered entrance for backlog items and dashboard widgets.",
+    "page": "Simple fade-in (opacity 0 to 1, translate-y-2 to 0)."
+  },
+  "media": {
+    "images": [
+      {
+        "category": "logo",
+        "url": "https://images.unsplash.com/photo-1776870467525-fe80f919d6ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxtaW5pbWFsJTIwZ2VvbWV0cmljJTIwbG9nbyUyMGRlc2lnbnxlbnwwfHx8fDE3Nzc4Mjg0NjR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract geometric logo for the AI Assistant brand"
+      },
+      {
+        "category": "auth_background",
+        "url": "https://images.unsplash.com/photo-1685543905636-cdc396ded922?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGFyY2hpdGVjdHVyZSUyMHdoaXRlJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3Nzc4Mjg0NzN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract geometric architecture to be used as side panel background in Auth/Login screens."
+      },
+      {
+        "category": "avatar_developer",
+        "url": "https://images.unsplash.com/photo-1752738372136-2602aaafdcb7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwzfHxkZXZlbG9wZXIlMjBwb3J0cmFpdCUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3Nzc4Mjg0NjR8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Portrait of a developer to use as placeholder user avatar."
+      }
+    ],
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5, consistent sizing (w-4 h-4 for inline, w-5 h-5 for nav)."
+    }
+  },
+  "accessibility": {
+    "contrast": "Text must meet APCA or WCAG AA 4.5:1. Primary button text MUST be white against #0033FF.",
+    "focus": "All interactive elements must have focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2",
+    "testing": "All interactive and key informational elements MUST include a data-testid attribute to facilitate robust automated testing."
+  },
+  "instructions_to_main_agent": [
+    "Use Shadcn UI for structural components (Tables, Dialogs, Dropdowns, Tabs, Forms). Modify their border-radius to rounded-sm or rounded-none to fit the 'Swiss' archetype.",
+    "Do not use transparent backgrounds for headers; use solid white or glassmorphism (bg-white/80 backdrop-blur-md) with a bottom border.",
+    "For the Sprint Dashboard layout, use CSS Grid. Ensure all cards fill their grid cells (h-full).",
+    "Data density is crucial. Use tables or dense lists for the backlog. Do not over-pad list items.",
+    "Avoid decorative gradients. Use flat colors or subtle 1px borders to separate content.",
+    "Implement the components in pure JavaScript/JSX (.js/.jsx files). DO NOT create or use TypeScript (.ts/.tsx) files.",
+    "Integrate the font families correctly in the CSS/Tailwind configuration before applying them."
+  ]
+}
